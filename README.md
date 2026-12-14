@@ -1,8 +1,8 @@
-<h1 align="center">Hi there, I'm Resyin 👋</h1>
+<h1 align="center">Hi there, I'm Resyin </h1>
 Frontend Developer | Building High Performance Web Applications with Next.js, React, TypeScript & Tailwind CSS | AI Integration
 
-- 🌐 Portfolio: https://resyindev.vercel.app
-- 💼 LinkedIn: https://linkedin.com/in/resyin-virzasa-hendriyanti
+- Portfolio: https://resyindev.vercel.app
+- LinkedIn: https://linkedin.com/in/resyin-virzasa-hendriyanti
 
 ### Tech Stack:
 <p>
